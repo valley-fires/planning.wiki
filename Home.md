@@ -2,7 +2,7 @@
 
 ## General Project Info
 
-- <lovelakecounty.com>
+- [lovelakecounty.com](http://lovelakecounty.com)
 - [Slack channel](https://lake-county-fire-slack.herokuapp.com/)
 - [Github organization](https://github.com/valley-fires)
 
